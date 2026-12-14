@@ -581,10 +581,18 @@ img {
 
 .tutor-photo-frame {
   aspect-ratio: 1 / 1.05;
-  background: linear-gradient(180deg, #56a7bd 0%, #3d8ea5 100%);
+  background: #ffffff;
   display: grid;
   place-items: center;
   overflow: hidden;
+  padding-top: 12px;
+}
+
+.tutor-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
 }
 
 .tutor-photo-caption {

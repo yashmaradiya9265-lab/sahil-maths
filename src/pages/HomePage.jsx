@@ -30,26 +30,12 @@ export default function HomePage() {
         <div className="container-wide hero-grid">
           <div className="hero-copy">
             <figure className="tutor-photo mobile-hero-photo">
-              <div className="tutor-photo-frame" aria-label="Sahil portrait">
-                <svg viewBox="0 0 240 240" width="210" height="210" aria-hidden="true">
-                  <circle cx="120" cy="88" r="46" fill="#ffffff" fillOpacity="0.92" />
-                  <path
-                    d="M42 222 C42 170 76 146 120 146 C164 146 198 170 198 222"
-                    fill="#ffffff"
-                    fillOpacity="0.92"
-                  />
-                  <text
-                    x="120"
-                    y="100"
-                    textAnchor="middle"
-                    fill="#4927cd"
-                    fontFamily="Geist, Arial, sans-serif"
-                    fontWeight="900"
-                    fontSize="36"
-                  >
-                    SM
-                  </text>
-                </svg>
+              <div className="tutor-photo-frame">
+                <img
+                  src="/sahil.jpg"
+                  alt="Sahil — Online Math Tutor for Classes 6–12"
+                  className="tutor-photo-img"
+                />
               </div>
               <figcaption className="tutor-photo-caption">
                 <strong>Sahil</strong>
@@ -107,26 +93,12 @@ export default function HomePage() {
         <div className="container">
           <div className="tutor-profile">
             <figure className="tutor-photo">
-              <div className="tutor-photo-frame" aria-label="Tutor portrait placeholder">
-                <svg viewBox="0 0 240 240" width="210" height="210" aria-hidden="true">
-                  <circle cx="120" cy="88" r="46" fill="#ffffff" fillOpacity="0.92" />
-                  <path
-                    d="M42 222 C42 170 76 146 120 146 C164 146 198 170 198 222"
-                    fill="#ffffff"
-                    fillOpacity="0.92"
-                  />
-                  <text
-                    x="120"
-                    y="100"
-                    textAnchor="middle"
-                    fill="#4927cd"
-                    fontFamily="Geist, Arial, sans-serif"
-                    fontWeight="900"
-                    fontSize="36"
-                  >
-                    SM
-                  </text>
-                </svg>
+              <div className="tutor-photo-frame">
+                <img
+                  src="/sahil.jpg"
+                  alt="Sahil — Online Math Tutor for Classes 6–12"
+                  className="tutor-photo-img"
+                />
               </div>
               <figcaption className="tutor-photo-caption">
                 <strong>Sahil</strong>
